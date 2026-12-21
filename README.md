@@ -2,12 +2,14 @@
 
 南京理工大学 2025 级计算机技术硕士在读，本科毕业于河北工业大学物联网工程。
 
-平时主要做 **AI Agent 应用开发、多智能体任务调度、RAG 评测** 以及 **测试开发 / 后端工程工具链**，之前在经纬恒润做过汽车电子测试开发与 Python 自动化工具实习。
+平时主要做 **AI Agent 应用开发、多智能体任务调度、RAG 评测** 以及 **车载/OS 测试开发与高可靠后端工程**，之前在经纬恒润做过汽车电子测试开发与 Python 自动化工具实习。
 
 ## 项目仓库
 
 - **[CARE-Psy (`psych-ai-companion`)](https://github.com/renshuomeng/psych-ai-companion)**  
   React + TypeScript + FastAPI 全栈 AI 心理陪伴系统，做了多组件风险分流、BM25 + `bge-m3` 混合检索与 RRF 重排、多模态输入和真实 API 配对评测。（第八届全球校园人工智能算法精英大赛省级三等奖）
+- **[autoos-agent](https://github.com/renshuomeng/autoos-agent)**  
+  车载/嵌入式 OS 长程自动化测试 Agent 框架：MCP 封装 ADB/受限 Shell、分级 UI 控件树与 SoM 视觉兜底、SQLite Checkpoint 断连续跑、归一化状态哈希死循环检测及 `logcat/dmesg` 异常监控。
 - **[AMR Rolling Repair (`amr-rolling-repair-showcase`)](https://github.com/renshuomeng/amr-rolling-repair-showcase)**  
   面向柔性制造多移动机器人（AMR）的动态任务规划与在线滚动修复实验记录，用确定性约束护栏处理插单与突发异常。
 - **[poly-agent-harness](https://github.com/renshuomeng/poly-agent-harness)**  
