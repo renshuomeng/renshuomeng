@@ -2,7 +2,7 @@
 
 南京理工大学 2025 级计算机技术硕士在读，本科毕业于河北工业大学物联网工程。
 
-平时主要做 **AI Agent 应用开发、多智能体任务调度、RAG 评测** 以及 **测试开发 / 自动化工具链**，之前在经纬恒润做过汽车电子测试开发与 Python 自动化工具实习。
+平时主要做 **AI Agent 应用开发、多智能体任务调度、RAG 评测** 以及 **测试开发 / 后端工程工具链**，之前在经纬恒润做过汽车电子测试开发与 Python 自动化工具实习。
 
 ## 项目仓库
 
@@ -16,6 +16,10 @@
   轻量有状态 Agent 运行时与评测小框架，包含 SQLite Checkpoint 断点续跑、Schema/状态机护栏、BM25 + 向量混合检索以及配对 Bootstrap 评测。
 - **[agent-qa-bench](https://github.com/renshuomeng/agent-qa-bench)**  
   接口与 LLM 应用测试工具集：支持从 OpenAPI 规范生成 Pytest 边界用例、模拟 429/超时/截断 JSON 做故障注入验证，并输出 CI 质量门禁报告。
+- **[iot-voice-testloop](https://github.com/renshuomeng/iot-voice-testloop)**  
+  面向智能音箱/电视/穿戴等语音 IoT 设备的自动化测试闭环：BM25 + `bge-m3` 历史缺陷库检索、需求变更边界用例生成、ADB/串口声明式 Skill 与失败自愈重试 Loop。
+- **[payguard-ai](https://github.com/renshuomeng/payguard-ai)**  
+  多币种跨境支付幂等网关与 AI 异常归因后端：FastAPI + 唯一幂等键 + 乐观锁状态机 + Redis Lua 分布式锁 + 回调补偿队列 + 结算单对账与英文排障工单 Agent。
 
 ## 常用技术栈
 
@@ -26,8 +30,8 @@
 ## 经历与荣誉
 
 - **经纬恒润（天津）** · 测试开发实习生（2024.10 – 2025.01）
+- 南京理工大学一等奖学金
 - 第八届全球校园人工智能算法精英大赛（AI+心理健康）省级三等奖（项目负责人）
 - MICCAI 2026 CHIMERA-AGENT 多智能体竞赛终榜第五名
-- 第十三届、十四届全国大学生数学竞赛河北省二等奖
 
 Email: `13831994904@163.com`
